@@ -1,0 +1,38 @@
+# 编译输出
+*.o
+*.d
+*.obj
+*.elf
+*.hex
+*.bin
+*.axf
+*.map
+*.lst
+*.crf
+*.lnp
+*.dep
+*.tmp
+*.log
+
+# Keil MDK 生成的临时文件
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+MDK-ARM/*.uvguix.*
+*.uvoptx
+*.uvguix
+*.scvd
+
+# CubeMX 自动生成的备份
+Backup/
+
+# Keil 编译日志/报告
+*.htm
+*.build_log.htm
+
+# 系统/编辑器垃圾
+Thumbs.db
+.DS_Store
+*.bak
+*~
