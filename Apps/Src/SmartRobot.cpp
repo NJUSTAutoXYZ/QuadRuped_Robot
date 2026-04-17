@@ -27,5 +27,6 @@ void SmartRobot::SetPosition(unsigned char *pos)
     {
         position[i] = pos[i];
         drive_board.SendFrame((unsigned char)(1 + i), position[i]);
+        HAL_Delay(10);
     }
 }
