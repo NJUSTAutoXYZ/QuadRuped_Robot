@@ -1,8 +1,8 @@
 #include "DriveBoard.hpp"
 
-void DriveBoard::Init()
+void DriveBoard::Init(UART_HandleTypeDef *huart)
 {
-    BspUart_InstRegister(&uart_inst, &huart1, BspUart_Type_DMA, BspUart_Type_DMA, 64, nullptr);
+    BspUart_InstRegister(&uart_inst, huart, BspUart_Type_DMA, BspUart_Type_Normal, 64, nullptr);
     HAL_Delay(100);
 }
 
@@ -16,7 +16,6 @@ void DriveBoard::SendFrame(unsigned char servo_id, unsigned char angle)
     frame[5] = 0x23;
 
     BspUart_Transmit(&uart_inst, frame, 6);
-    WaitForReady();
 }
 
 void DriveBoard::WaitForReady()

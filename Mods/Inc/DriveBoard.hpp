@@ -26,7 +26,7 @@ private:
     void WaitForReady();
 
 public:
-    void Init();
+    void Init(UART_HandleTypeDef *huart);
 
     void SendFrame(unsigned char servo_id, unsigned char angle);
 };
