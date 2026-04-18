@@ -18,6 +18,8 @@ public:
     void Start();
 
     void Test();
+
+	void Move();
 };
 
 extern SmartRobot &smart_robot;
